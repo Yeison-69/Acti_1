@@ -1,0 +1,12 @@
+# Dependencias del proyecto
+# Instaladas con: pip install -r requirements.txt
+
+# Biblioteca para realizar peticiones HTTP
+requests==2.31.0
+
+# Biblioteca para validación de datos
+pydantic==2.5.0
+
+# Herramientas de desarrollo (opcional)
+# pytest==7.4.3
+# black==23.12.0

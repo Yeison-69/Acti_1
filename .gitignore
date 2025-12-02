@@ -1,0 +1,33 @@
+# Entorno virtual
+.venv/
+venv/
+ENV/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Archivos de distribución
+*.egg-info/
+dist/
+build/
+
+# Archivos temporales
+.env
+*.log
+*.tmp
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
